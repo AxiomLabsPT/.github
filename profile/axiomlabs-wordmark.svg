@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+<title id="title">AXIOMLABS</title>
+<defs>
+ <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".48" stop-color="#c6c9d1"/><stop offset="1" stop-color="#777d89"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4b7ff"/><stop offset=".52" stop-color="#a020f0"/><stop offset="1" stop-color="#6500d2"/></linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g transform="translate(28 20) scale(.86)">
+ <circle cx="180" cy="180" r="150" fill="none" stroke="url(#violet)" stroke-width="8" opacity=".95" stroke-dasharray="790 160" transform="rotate(-42 180 180)" filter="url(#glow)"/>
+ <path d="M35 292 164 62 Q180 34 196 62 L325 292 258 292 180 139 102 292Z" fill="url(#silver)" stroke="#f4f4f8" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M112 310 180 211 248 310 180 278Z" fill="url(#violet)" stroke="#d7a4ff" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+</g>
+<text x="370" y="222" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="500" letter-spacing="7"><tspan fill="url(#silver)">AXIOM</tspan><tspan fill="url(#violet)">LABS</tspan></text>
+</svg>
