@@ -1,14 +1,14 @@
-<div align="center">
-<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/AXIOMLABS_02_simbolo_com_nome.png" width="560" alt="AXIOMLABS - Ideas Into Innovation" />
-### PORTUGUESE INDEPENDENT TECHNOLOGY LABORATORY
+<p align="center">
+  <img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/AXIOMLABS_02_simbolo_com_nome.png" width="360" alt="AXIOMLABS logo" />
+</p>
 
-**Based in Portugal · Building for the world**
+<h1 align="center">PORTUGUESE INDEPENDENT TECHNOLOGY LABORATORY</h1>
 
-Independent developers building software, tools and experiments driven by curiosity and practical engineering.
+<p align="center"><strong>Based in Portugal · Building for the world</strong></p>
 
-[Explore our repositories](https://github.com/orgs/FrameForge-Beta/repositories)
+<p align="center">Independent developers building software, tools and experiments driven by curiosity and practical engineering.</p>
 
-</div>
+<p align="center"><a href="https://github.com/orgs/FrameForge-Beta/repositories">Explore our repositories</a></p>
 
 ---
 
@@ -29,18 +29,15 @@ We build what interests us, learn by shipping, and keep each project focused on 
 
 ## How we work
 
-- **Independent by design** - we choose the problems and technologies we want to explore.
-- **Engineering first** - practical software, thoughtful implementation and continuous iteration.
-- **Open collaboration** - feedback, bug reports and contributions are welcome where a project supports them.
+- **Independent by design** — we choose the problems and technologies we want to explore.
+- **Engineering first** — practical software, thoughtful implementation and continuous iteration.
+- **Open collaboration** — feedback, bug reports and contributions are welcome where a project supports them.
 
 ## Get involved
 
 Explore a project's repository and documentation. Use that project's **Issues** tab for bug reports, questions or feature ideas; contribution instructions are maintained alongside each project.
 
-<div align="center">
+---
 
-**AXIOMLABS** · Portuguese Independent Technology Laboratory
-
-*Ideas Into Innovation.*
-
-</div>
+<p align="center"><strong>AXIOMLABS</strong> · Portuguese Independent Technology Laboratory</p>
+<p align="center"><em>Ideas Into Innovation.</em></p>
