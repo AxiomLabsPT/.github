@@ -10,7 +10,7 @@
 
 Independent developers building software, tools and experiments driven by curiosity and practical engineering.
 
-[Repositories](https://github.com/orgs/FrameForge-Beta/repositories) · [Discussions](https://github.com/orgs/FrameForge-Beta/discussions) · [Report an issue](https://github.com/FrameForge-Beta)
+[Explore our repositories](https://github.com/orgs/FrameForge-Beta/repositories)
 
 </div>
 
@@ -24,12 +24,12 @@ We build what interests us, learn by shipping, and keep each project focused on 
 
 ## Projects
 
-| Project | What it does |
-| --- | --- |
-| [HyperCore-Beta](https://github.com/FrameForge-Beta/HyperCore-Beta) | Windows toolkit for hardware diagnostics, telemetry, performance tuning and application management. |
-| [Tasca](https://github.com/FrameForge-Beta/Tasca) | Peer-to-peer chat and voice project built around decentralized groups and encrypted communication. |
-| [SteamToolkitMRM](https://github.com/FrameForge-Beta/SteamToolkitMRM) | Windows utility for Steam data backups, restore workflows and cloud synchronization with TeleDisco. |
-| [TeleDisco-MRM](https://github.com/FrameForge-Beta/TeleDisco-MRM) | Telegram-powered storage and folder synchronization for Windows, with version history and encryption. |
+| Project | Overview | Repository |
+| --- | --- | --- |
+| **HyperCore** | Windows toolkit for hardware diagnostics, ETW telemetry, performance tuning, gaming tools and application management. | [Explore](https://github.com/FrameForge-Beta/HyperCore-Beta) |
+| **Tasca** | Peer-to-peer chat and voice project built around decentralized groups and encrypted communication. | [Explore](https://github.com/FrameForge-Beta/Tasca) |
+| **Steam Toolkit MRM** | Windows utility for Steam data backups, restore workflows, version management and cloud synchronization. | [Explore](https://github.com/FrameForge-Beta/SteamToolkitMRM) |
+| **TeleDisco MRM** | Telegram-powered storage and folder synchronization for Windows, with version history and encryption. | [Explore](https://github.com/FrameForge-Beta/TeleDisco-MRM) |
 
 ## How we work
 
@@ -39,7 +39,7 @@ We build what interests us, learn by shipping, and keep each project focused on 
 
 ## Get involved
 
-Explore the repositories, read each project's documentation, and use its Issues tab for questions, bug reports or ideas. Contribution guidelines are maintained at the individual project level.
+Explore a project's repository and documentation. Use that project's **Issues** tab for bug reports, questions or feature ideas; contribution instructions are maintained alongside each project.
 
 <div align="center">
 
