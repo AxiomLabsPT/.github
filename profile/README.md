@@ -1,7 +1,5 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/axiomlabs-wordmark.svg" width="560" alt="AXIOMLABS — Ideas Into Innovation" />
-
+<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/AXIOMLABS_02_simbolo_com_nome.png" width="560" alt="AXIOMLABS - Ideas Into Innovation" />
 ### PORTUGUESE INDEPENDENT TECHNOLOGY LABORATORY
 
 **Based in Portugal · Building for the world**
