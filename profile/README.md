@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/axiomlabs-avatar.png" width="150" alt="AXIOMLABS emblem" />
+<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/axiomlabs-logo.jpg" width="420" alt="AXIOMLABS — Ideas Into Innovation" />
 
-# AXIOMLABS
+### PORTUGUESE INDEPENDENT TECHNOLOGY LABORATORY
 
-### INDEPENDENT TECHNOLOGY LABORATORY
-
-**Ideas Into Innovation.**
+**Based in Portugal · Building for the world**
 
 Independent developers building software, tools and experiments driven by curiosity and practical engineering.
 
@@ -18,7 +16,7 @@ Independent developers building software, tools and experiments driven by curios
 
 ## What we do
 
-AXIOMLABS is an independent technology lab where ideas become real projects. We explore different areas of software engineering, from desktop applications and system tools to peer-to-peer communication and storage.
+AXIOMLABS is an independent technology lab from Portugal where ideas become real projects. We explore different areas of software engineering, from desktop applications and system tools to peer-to-peer communication and storage.
 
 We build what interests us, learn by shipping, and keep each project focused on solving a real problem.
 
@@ -33,9 +31,9 @@ We build what interests us, learn by shipping, and keep each project focused on 
 
 ## How we work
 
-- **Independent by design** — we choose the problems and technologies we want to explore.
-- **Engineering first** — practical software, thoughtful implementation and continuous iteration.
-- **Open collaboration** — feedback, bug reports and contributions are welcome where a project supports them.
+- **Independent by design** - we choose the problems and technologies we want to explore.
+- **Engineering first** - practical software, thoughtful implementation and continuous iteration.
+- **Open collaboration** - feedback, bug reports and contributions are welcome where a project supports them.
 
 ## Get involved
 
@@ -43,7 +41,7 @@ Explore a project's repository and documentation. Use that project's **Issues** 
 
 <div align="center">
 
-**AXIOMLABS** · Independent Technology Laboratory
+**AXIOMLABS** · Portuguese Independent Technology Laboratory
 
 *Ideas Into Innovation.*
 
