@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/AXIOMLABS_02_simbolo_com_nome.png" width="360" alt="AXIOMLABS logo" />
+  <img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/AXIOMLABS_02_simbolo_com_nome_transparent.png" width="360" alt="AXIOMLABS logo" />
 </p>
 
 <h1 align="center">PORTUGUESE INDEPENDENT TECHNOLOGY LABORATORY</h1>
