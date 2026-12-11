@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/axiomlabs-mark.svg" width="150" alt="AXIOMLABS emblem" />
+<img src="https://raw.githubusercontent.com/FrameForge-Beta/.github/main/profile/axiomlabs-avatar.png" width="150" alt="AXIOMLABS emblem" />
 
 # AXIOMLABS
 
