@@ -26,6 +26,7 @@ We build what interests us, learn by shipping, and keep each project focused on 
 | **Tasca** | Peer-to-peer chat and voice project built around decentralized groups and encrypted communication. | [Explore](https://github.com/FrameForge-Beta/Tasca) |
 | **Steam Toolkit MRM** | Windows utility for Steam data backups, restore workflows, version management and cloud synchronization. | [Explore](https://github.com/FrameForge-Beta/SteamToolkitMRM) |
 | **TeleDisco MRM** | Telegram-powered storage and folder synchronization for Windows, with version history and encryption. | [Explore](https://github.com/FrameForge-Beta/TeleDisco-MRM) |
+| **Relógio Repetidor** | Windows clock with a repeating timer: it counts down, sounds an alarm and restarts with one click. | [Explore](https://github.com/AxiomLabsPT/RelogioRepetidor) |
 
 ## How we work
 
